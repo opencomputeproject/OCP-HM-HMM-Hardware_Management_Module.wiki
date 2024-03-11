@@ -192,7 +192,7 @@ This document contains pin definition revisions for the DC-SCM 2.0
 ==Past Call Recordings==
 
 ===DC-SCM===
-
+* [https://drive.google.com/file/d/1QYy1mUOMotphV3u7NBp_ljtLb9_xJg21/view?usp=sharing HWMM update March, 2024]
 * [https://www.youtube.com/watch?v=NTmXtWq6BG8 DC-SCM2.0 May 2nd, 2022]
 * [https://www.youtube.com/watch?v=-DsYm4wsRj0 DC-SCM2.0 April 4, 2022]
 * [https://www.youtube.com/watch?v=d9W7T5cAjzQ DC-SCM2.0 March 7, 2022]
@@ -214,39 +214,3 @@ This document contains pin definition revisions for the DC-SCM 2.0
 * [https://www.youtube.com/watch?v=0ITzta35TAs February 8th, 2021]
 * [https://www.youtube.com/watch?v=fwT1Ej2vCHY February 1st, 2021]
 * [https://www.youtube.com/watch?v=hdo308ss_tc January 25th, 2021]
-
-===Mech.===
-
-* [https://www.youtube.com/watch?v=ffBcR9N2Zyk Feb 2, 2024]
-* [https://www.youtube.com/watch?v=CoYdRff_6UU Jan 19, 2024]
-* [https://www.youtube.com/watch?v=5cSo_bNp7Uc Jan 12, 2024]
-* [https://www.youtube.com/watch?v=dIbJKaL5-Ew Dec 15, 2023]
-* [https://www.youtube.com/watch?v=EFMosoLwEO8 Dec 1, 2023]
-* [https://www.youtube.com/watch?v=WvEvFqDHloc Nov 17, 2023]
-* [https://www.youtube.com/watch?v=vdwbQWirwUE Nov 3, 2023]
-* [https://www.youtube.com/watch?v=h0Hupr-0Z9A Oct 27, 2023]
-* [https://www.youtube.com/watch?v=EyQAcFeW-G8 Oct 6, 2023]
-
-===Type1===
-
-* [https://www.youtube.com/watch?v=yyHxsfnACHA February 5, 2024 T1:00PM]
-* [https://www.youtube.com/watch?v=48oegy59Qi0 February 5, 2024 T12:30PM]
-* [https://www.youtube.com/watch?v=_niS4BQ-4sM January 29, 2024]
-* [https://www.youtube.com/watch?v=VZSC5RX12JY January 23, 2024]
-* [https://www.youtube.com/watch?v=-4vrSusXqz0 January 22, 2024]
-* [https://www.youtube.com/watch?v=9A00PJ9E4Tc January 08, 2024]
-* [https://www.youtube.com/watch?v=Wok5rBvf0_4 December 11, 2023]
-* [https://www.youtube.com/watch?v=jWbcGlnE0Ww December 04, 2023]
-* [https://www.youtube.com/watch?v=_6dk-qJEOEA November 27, 2023]
-* [https://www.youtube.com/watch?v=g83GGuR3a9g November 20, 2023 @ 10:00AM]
-* [https://www.youtube.com/watch?v=L2UtZ23-Do4 November 20, 2023 @ 9:25AM]
-* [https://www.youtube.com/watch?v=NsYWwLyYGtc November 13, 2023]
-* [https://www.youtube.com/watch?v=MhgaS-GXNDg November 06, 2023]
-* [https://www.youtube.com/watch?v=edlbq5XNeQU October 30, 2023]
-* [https://www.youtube.com/watch?v=nuaMY0L3lVI October 23, 2023 @ 10:00AM]
-* [https://www.youtube.com/watch?v=wEJuOfJpuSo October 23, 2023 @ 9:31AM]
-* [https://www.youtube.com/watch?v=SAIhGWuWTec October 09, 2023]
-* [https://www.youtube.com/watch?v=AHQT5r4iFqE October 02, 2023]
-* [https://www.youtube.com/watch?v=O67JU8x4yUo September 25, 2023]
-* [https://www.youtube.com/watch?v=9w2hnchWkJI September 18, 2023]
-* [https://www.youtube.com/watch?v=5vY7Ijvs8_I September 11, 2023]
